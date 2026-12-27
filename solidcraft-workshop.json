@@ -1,28 +1,36 @@
 {
-    "schema":  1,
-    "id":  "axes-generaux",
-    "name":  "Axes",
-    "kind":  "plugin",
-    "version":  "0.2.1",
-    "licence":  "MIT",
-    "min_app_version":  "0.72.0",
-    "summary":  "Pose les axes généraux sur une face plane : une esquisse, puis une rainure.",
-    "description":  "README.md",
-    "category":  "tools",
-    "tags":  [
-                 "axes",
-                 "esquisse"
-             ],
-    "permissions":  [
-                        "commands:document",
-                        "commands:model",
-                        "commands:sketch",
-                        "commands:solid"
-                    ],
-    "files":  [
-                  {
-                      "path":  "axes-generaux-0.2.1.zip",
-                      "role":  "package"
-                  }
-              ]
+  "schema": 1,
+  "id": "axes-generaux",
+  "name": "Axes",
+  "kind": "plugin",
+  "version": "0.2.1",
+  "licence": "MIT",
+  "min_app_version": "0.72.0",
+  "summary": "Pose les axes généraux sur une face plane : une esquisse, puis une rainure.",
+  "description": "README.md",
+  "category": "tools",
+  "tags": [
+    "axes",
+    "esquisse"
+  ],
+  "permissions": [
+    "commands:document",
+    "commands:model",
+    "commands:sketch",
+    "commands:solid"
+  ],
+  "files": [
+    {
+      "path": "axes-generaux-0.2.1.zip",
+      "role": "package"
+    },
+    {
+      "path": "couverture.png",
+      "role": "image"
+    },
+    {
+      "path": "vue-dessus.png",
+      "role": "image"
+    }
+  ]
 }

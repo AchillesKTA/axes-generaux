@@ -1,8 +1,12 @@
 # Axes
 
-Plugiciel SolidCraft.
+![Axes](couverture.png)
 
 Pose les axes généraux sur une face plane : une esquisse, puis une rainure. Le + ajoute un axe. Chaque axe passe par le milieu tant que son décalage reste à 0 ; dès qu'on le change, c'est le placement manuel.
+
+L'image montre une plaque carrée avec une croix et les deux diagonales. La vue de dessus montre les rainures.
+
+![Vue de dessus](vue-dessus.png)
 
 Version actuelle : 0.2.1
 
